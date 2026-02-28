@@ -1,7 +1,9 @@
 ## 前后端分离项目（前后端分离项目）
 技术栈：
 后端：SpringBoot3 + MySQL +Redis(基于Session权限校验)
+
 前端：vue3+vite+ElementPlus
+
 登录功能：
 1. 用户登录成之后，才能访问index路径下的页面
 2. 用户如果没有登录，那么会自动跳转到登录界面
